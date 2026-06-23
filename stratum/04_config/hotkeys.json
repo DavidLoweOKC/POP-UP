@@ -1,0 +1,18 @@
+[
+  {
+    "keys": "Ctrl+Alt+C",
+    "action": "open_clipboard"
+  },
+  {
+    "keys": "Ctrl+Alt+P",
+    "action": "open_prompts"
+  },
+  {
+    "keys": "Ctrl+Alt+L",
+    "action": "open_links"
+  },
+  {
+    "keys": "Ctrl+Alt+T",
+    "action": "open_tts"
+  }
+]

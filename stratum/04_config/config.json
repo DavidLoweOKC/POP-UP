@@ -1,0 +1,10 @@
+{
+  "app_name": "Stratum",
+  "ui_mode": "panel",
+  "hotkeys": {
+    "clipboard": "Ctrl+Alt+C",
+    "prompts": "Ctrl+Alt+P",
+    "links": "Ctrl+Alt+L",
+    "tts": "Ctrl+Alt+T"
+  }
+}
